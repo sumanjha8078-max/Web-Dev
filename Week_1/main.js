@@ -1,15 +1,16 @@
-function square(a){
-    return a*a;
-}
-function cube(a){
-    return a*a*a;
-}
-
-function sumOfSomething(a, b, fn){
-    return fn(a) + fn(b);
+function krishna(){
+    const p = new Promise(function(resolve){
+        setTimeout(function(){
+            resolve("Hi There");
+        }, 3000)
+    }); 
+    return p;
 }
 
-const ans1 = sumOfSomething(6, 4, square);
-console.log(ans1);
-const ans2 = sumOfSomething(6, 4, cube);
-console.log(ans2);
+async function main(){
+    const val = await krishna();
+    console.log(val);
+    console.log("test");
+}
+
+main();
